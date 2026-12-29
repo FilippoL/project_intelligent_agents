@@ -72,3 +72,13 @@ a function which gets course packages from random and hard filter only agents
 and makes a comparison with our agent by accuracy.
 
 ![](media/ad5a24e12b07faf421e3603e5bc7793d.jpg)
+
+### About this repository
+
+Group coursework on intelligent agents (September to October 2019): an agent that recommends course packages to students, using an OWL ontology (`ontology.owl`, `ultimate_ontology.owl`, loaded with Owlready2), a state machine for the dialogue and a trust system.
+
+This is a fork of [Olu93/project_intelligent_agents](https://github.com/Olu93/project_intelligent_agents). Commit authors include sorindragan, Olusanmi Hundogan, Filippo Libardi, Mike Ternyuk and Samuel Galanakis.
+
+`quickstart.py` adds events to Google Calendar. To use it, create your own OAuth client and put its `credentials.json` in `data/`.
+
+The final report and project brief are in the PDF files. No licence has been chosen. Not re-verified since 2019.
